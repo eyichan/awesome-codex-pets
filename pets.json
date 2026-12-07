@@ -1,5 +1,28 @@
 [
   {
+    "id": "codex-frog",
+    "displayName": "Codex Frog",
+    "description": "Compact blue and purple pixel frog with large eyes, pale belly, and nine verified atlas state rows.",
+    "author": "Maneesh K.",
+    "kind": "animal",
+    "tags": [
+      "frog",
+      "blue",
+      "purple",
+      "pixel-art"
+    ],
+    "addedAt": "2026-12-07",
+    "spriteVersionNumber": 1,
+    "sourceAttribution": {
+      "label": "Source: Petdex ↗",
+      "url": "https://petdex.crafter.run/pets/codex-frog"
+    },
+    "pageUrl": "https://codexpets.org/pets/codex-frog",
+    "downloadUrl": "https://codexpets.org/api/pets/codex-frog/download",
+    "spritesheetUrl": "https://codexpets.org/pets/codex-frog/spritesheet.webp",
+    "manifestUrl": "https://codexpets.org/pets/codex-frog/pet.json"
+  },
+  {
     "id": "nappy-owl",
     "displayName": "Nappy Owl",
     "description": "Round white owl with a yellow beak, peach cheeks, blue sleep bubbles, flat Failed posture, and occasional gold-rimmed monocle in Review.",
