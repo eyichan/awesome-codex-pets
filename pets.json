@@ -1,5 +1,28 @@
 [
   {
+    "id": "tink",
+    "displayName": "TINK",
+    "description": "A clockwork sparrow by samad featuring brass gears, a key behind the wing, and front poses that change the silhouette.",
+    "author": "samad",
+    "kind": "animal",
+    "tags": [
+      "sparrow",
+      "clockwork",
+      "bird",
+      "brass"
+    ],
+    "addedAt": "2026-12-20",
+    "spriteVersionNumber": 1,
+    "sourceAttribution": {
+      "label": "Source: Petdex ↗",
+      "url": "https://petdex.crafter.run/pets/tink"
+    },
+    "pageUrl": "https://codexpets.org/pets/tink",
+    "downloadUrl": "https://codexpets.org/api/pets/tink/download",
+    "spritesheetUrl": "https://codexpets.org/pets/tink/spritesheet.webp",
+    "manifestUrl": "https://codexpets.org/pets/tink/pet.json"
+  },
+  {
     "id": "codex-frog",
     "displayName": "Codex Frog",
     "description": "Compact blue and purple pixel frog with large eyes, pale belly, and nine verified atlas state rows.",
