@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Codex Pets](https://img.shields.io/badge/Codex%20Pets-codexpets.org-20a4f3)](https://codexpets.org)
-[![Pets](https://img.shields.io/badge/downloadable%20pets-88-2f9e44)](./pets.json)
+[![Pets](https://img.shields.io/badge/downloadable%20pets-89-2f9e44)](./pets.json)
 
 Download a Codex Pet, give your Codex workspace an animated companion, and add personality to AI-assisted coding.
 
@@ -26,6 +26,7 @@ From there, choose a pet, open its preview page, and download the install-ready 
 
 ### Animals
 
+- [Wave Whale](./pets/wave-whale/) - A blue whale by ibreeze2017 with a spotted back, pink cheeks and a pair of flippers that meet under a tiny spout of water. [Preview](https://codexpets.org/pets/wave-whale) | [Download](https://codexpets.org/api/pets/wave-whale/download) [Source: Petdex ↗](https://petdex.crafter.run/pets/wave-whale)
 - [TINK](./pets/tink/) - A clockwork sparrow by samad featuring brass gears, a key behind the wing, and front poses that change the silhouette. [Preview](https://codexpets.org/pets/tink) | [Download](https://codexpets.org/api/pets/tink/download) [Source: Petdex ↗](https://petdex.crafter.run/pets/tink)
 - [Codex Frog](./pets/codex-frog/) - Compact blue and purple pixel frog with large eyes, pale belly, and nine verified atlas state rows. [Preview](https://codexpets.org/pets/codex-frog) | [Download](https://codexpets.org/api/pets/codex-frog/download) [Source: Petdex ↗](https://petdex.crafter.run/pets/codex-frog)
 - [Nappy Owl](./pets/nappy-owl/) - Round white owl with a yellow beak, peach cheeks, blue sleep bubbles, flat Failed posture, and occasional gold-rimmed monocle in Review. [Preview](https://codexpets.org/pets/nappy-owl) | [Download](https://codexpets.org/api/pets/nappy-owl/download) [Source: Petdex ↗](https://petdex.crafter.run/pets/nappy-owl)

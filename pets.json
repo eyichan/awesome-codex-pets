@@ -1,5 +1,28 @@
 [
   {
+    "id": "wave-whale",
+    "displayName": "Wave Whale",
+    "description": "A blue whale by ibreeze2017 with a spotted back, pink cheeks and a pair of flippers that meet under a tiny spout of water.",
+    "author": "ibreeze2017",
+    "kind": "animal",
+    "tags": [
+      "whale",
+      "blue",
+      "ocean",
+      "flippers"
+    ],
+    "addedAt": "2026-12-26",
+    "spriteVersionNumber": 1,
+    "sourceAttribution": {
+      "label": "Source: Petdex ↗",
+      "url": "https://petdex.crafter.run/pets/wave-whale"
+    },
+    "pageUrl": "https://codexpets.org/pets/wave-whale",
+    "downloadUrl": "https://codexpets.org/api/pets/wave-whale/download",
+    "spritesheetUrl": "https://codexpets.org/pets/wave-whale/spritesheet.webp",
+    "manifestUrl": "https://codexpets.org/pets/wave-whale/pet.json"
+  },
+  {
     "id": "tink",
     "displayName": "TINK",
     "description": "A clockwork sparrow by samad featuring brass gears, a key behind the wing, and front poses that change the silhouette.",
